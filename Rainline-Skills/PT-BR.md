@@ -1,12 +1,12 @@
 # Rainline Skills · Português (Brasil)
 
-![Skills](https://img.shields.io/badge/Skills-68-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-272-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-80-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-320-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
 
 [English](EN.md) · [Русский](RU.md) · [Português (Brasil)](PT-BR.md) · [Español (Argentina)](ES-AR.md)
 
 Escolha a tarefa, anexe os materiais necessários e adapte o exemplo. Confira o resultado antes de compartilhar. Os guias exigem acesso separado às ferramentas correspondentes.
 
-[HyperFrames](#hyperframes) · [Adobe](#adobe) · [Workspace](#workspace) · [ChatGPT](#chatgpt) · [Office](#office) · [Remotion](#remotion) · [OpenAI](#openai)
+[🎮 3D Games](#3d-games) · [HyperFrames](#hyperframes) · [Adobe](#adobe) · [Workspace](#workspace) · [ChatGPT](#chatgpt) · [Office](#office) · [Remotion](#remotion) · [OpenAI](#openai)
 
 ## HyperFrames
 
@@ -586,3 +586,77 @@ Escolha a tarefa, anexe os materiais necessários e adapte o exemplo. Confira o 
 
 ✅ exemplo sem chaves e link
 
+
+## 3D Games
+
+### 69 · three-scene
+
+> Crie uma arena responsiva em Three.js.
+
+[🎮 SKILL.md · EN](dist/rainline-three-scene/SKILL.md)
+
+### 70 · player-motion
+
+> Mova o personagem em relação à câmera.
+
+[🎮 SKILL.md · EN](dist/rainline-player-motion/SKILL.md)
+
+### 71 · follow-camera
+
+> Evite paredes com a câmera em terceira pessoa.
+
+[🎮 SKILL.md · EN](dist/rainline-follow-camera/SKILL.md)
+
+### 72 · physics-step
+
+> Separe a física da renderização.
+
+[🎮 SKILL.md · EN](dist/rainline-physics-step/SKILL.md)
+
+### 73 · wrestling
+
+> Crie uma queda de luta livre com ataque às pernas.
+
+[🎮 SKILL.md · EN](dist/rainline-wrestling/SKILL.md)
+
+### 74 · combat-timing
+
+> Ajuste golpes e defesa em um jogo esportivo.
+
+[🎮 SKILL.md · EN](dist/rainline-combat-timing/SKILL.md)
+
+### 75 · car-drift
+
+> Ajuste o drift em pista fechada.
+
+[🎮 SKILL.md · EN](dist/rainline-car-drift/SKILL.md)
+
+### 76 · npc-navigation
+
+> Guie um NPC entre obstáculos.
+
+[🎮 SKILL.md · EN](dist/rainline-npc-navigation/SKILL.md)
+
+### 77 · character-animation
+
+> Combine repouso, caminhada e corrida.
+
+[🎮 SKILL.md · EN](dist/rainline-character-animation/SKILL.md)
+
+### 78 · gltf-assets
+
+> Importe e otimize um personagem GLB.
+
+[🎮 SKILL.md · EN](dist/rainline-gltf-assets/SKILL.md)
+
+### 79 · touch-controls
+
+> Adicione joystick e botões para celular.
+
+[🎮 SKILL.md · EN](dist/rainline-touch-controls/SKILL.md)
+
+### 80 · mobile-performance
+
+> Analise quedas de FPS na fase 3D móvel.
+
+[🎮 SKILL.md · EN](dist/rainline-mobile-performance/SKILL.md)

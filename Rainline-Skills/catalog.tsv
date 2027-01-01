@@ -66,3 +66,15 @@ remotion-saas	Design a render queue with retry limits	Спроектируй о�
 remotion-studio	Open Studio and preview the first 90 frames	Покажи первые 90 кадров в Studio	Mostre os primeiros 90 quadros no Studio	Mostrá los primeros 90 fotogramas en Studio
 remotion-upgrade	Check package versions and plan a reversible upgrade	Сверь версии пакетов и составь план обновления с откатом	Confira versões e planeje atualização com reversão	Revisá versiones y planificá una actualización reversible
 openai-docs	Find an official Responses API example and cite the guide	Найди официальный пример Responses API и дай ссылку	Busque um exemplo oficial da Responses API e cite o guia	Buscá un ejemplo oficial de Responses API y citá la guía
+three-scene	Build a responsive Three.js arena	Создай адаптивную 3D-арену на Three.js	Crie uma arena responsiva em Three.js	Creá una arena adaptable en Three.js
+player-motion	Move a third-person player relative to the camera	Сделай движение героя относительно камеры	Mova o personagem em relação à câmera	Mové al personaje según la cámara
+follow-camera	Make a third-person camera avoid walls	Настрой камеру от третьего лица без прохода сквозь стены	Evite paredes com a câmera em terceira pessoa	Evitá paredes con la cámara en tercera persona
+physics-step	Separate physics ticks from rendering	Отдели физику от частоты кадров	Separe a física da renderização	Separá la física del renderizado
+wrestling	Prototype a freestyle wrestling takedown	Сделай проход в ноги в вольной борьбе	Crie uma queda de luta livre com ataque às pernas	Armá un derribo de lucha libre con entrada a las piernas
+combat-timing	Add timed strikes and blocking to a sports game	Настрой удары и блок в спортивной игре	Ajuste golpes e defesa em um jogo esportivo	Ajustá golpes y bloqueo en un juego deportivo
+car-drift	Tune an arcade drift on a closed track	Настрой аркадный дрифт на закрытой трассе	Ajuste o drift em pista fechada	Ajustá el derrape en pista cerrada
+npc-navigation	Route an NPC around obstacles	Проложи путь NPC в обход препятствий	Guie um NPC entre obstáculos	Guiá a un NPC entre obstáculos
+character-animation	Blend idle, walk and run animations	Смешай анимации покоя, шага и бега	Combine repouso, caminhada e corrida	Combiná reposo, caminata y carrera
+gltf-assets	Import and optimize a GLB character	Импортируй и оптимизируй героя GLB	Importe e otimize um personagem GLB	Importá y optimizá un personaje GLB
+touch-controls	Add a joystick and action buttons for mobile	Добавь джойстик и кнопки действий на телефон	Adicione joystick e botões para celular	Agregá joystick y botones para celular
+mobile-performance	Profile frame drops on a mobile 3D level	Найди причины падения FPS на мобильном 3D-уровне	Analise quedas de FPS na fase 3D móvel	Analizá caídas de FPS en el nivel 3D móvil

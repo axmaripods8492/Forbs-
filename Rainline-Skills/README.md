@@ -4,20 +4,27 @@
 
 **Video · Design · Automation · Documents**
 
-![Skills](https://img.shields.io/badge/Skills-68-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-272-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-80-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-320-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
 
 [English](EN.md) · [Русский](RU.md) · [Português do Brasil](PT-BR.md) · [Español de Argentina](ES-AR.md)
 
 </div>
 
-Independent, multilingual task guides for AI assistants. Pick a workflow, supply your own materials and check the result against a concrete target. Each language edition covers all 68 tasks.
+Independent, multilingual task guides for AI assistants. Pick a workflow, supply your own materials and check the result against a concrete target. Each language edition covers all 80 tasks.
 
 **Rainline Skills** — каталог задач для ИИ-ассистентов. В каждой карточке есть три части. 📥 показывает, что подготовить, цитата даёт готовый запрос, а ✅ подсказывает, как проверить результат.
+
+## 🎮 3D Game Development
+
+[12 игровых навыков](games/README.md) · [Все 80 файлов SKILL.md](dist/) · [Примеры JavaScript](games/motion.mjs)
+
+Начни с движения и камеры, затем подключи физику и сенсорное управление. Для спортивного прототипа выбери борьбу или тайминг ударов. Для автосимулятора попробуй модель бокового сцепления. Подробные алгоритмы и проверки игровых навыков написаны на английском, примеры запросов доступны на четырёх языках.
 
 ## 🧭 Каталог · Explore
 
 | Раздел | Карточки | Что можно сделать |
 | --- | ---: | --- |
+| 🎮 [3D Games](games/README.md) | 12 | Three.js, анимация, борьба, управление, дрифт, NPC и оптимизация |
 | 🟪 [HyperFrames](RU.md#hyperframes) | 5 | Анимировать заголовки, собрать HTML-заставку или превратить лендинг в видеодемо |
 | 🟥 [Adobe](RU.md#adobe) | 18 | Обработать серию фотографий, очистить речь от шума, подготовить макеты для соцсетей |
 | 🟦 [Workspace](RU.md#workspace) | 11 | Найти файлы, собрать шаблон брифа, разобрать комментарии команды |
@@ -56,7 +63,7 @@ cd Rainline-Skills
 python3 build.py
 ```
 
-[build.py](build.py) читает [catalog.tsv](catalog.tsv). В каждой строке пять полей, разделённых табуляцией. Первое поле задаёт идентификатор, следующие четыре содержат примеры EN, RU, PT-BR и ES-AR. Для текущей версии требуется ровно 68 уникальных идентификаторов.
+[build.py](build.py) читает [catalog.tsv](catalog.tsv). В каждой строке пять полей, разделённых табуляцией. Первое поле задаёт идентификатор, следующие четыре содержат примеры EN, RU, PT-BR и ES-AR. Для текущей версии требуется ровно 80 уникальных идентификаторов.
 
 После запуска открой, например, `dist/rainline-remotion-render/SKILL.md`. Генератор включает общий порядок работы и примеры из TSV. Дополнительные подсказки для проверки хранятся в языковых руководствах. При повторном запуске файлы в папках навыков перезаписываются.
 

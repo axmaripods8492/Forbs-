@@ -1,0 +1,50 @@
+{
+  "three-scene": [
+    "Set a meter scale and Y-up axes. Separate the scene, camera and renderer. Size the drawing buffer from the container, cap pixel ratio and update the projection on resize. Dispose of resources when leaving the scene.",
+    "Rotate the phone twice and check that circles stay round and only one render loop runs."
+  ],
+  "player-motion": [
+    "Project camera forward onto the ground. Derive a horizontal right vector, clamp input length to one and integrate velocity using seconds. Preserve analog input below full tilt.",
+    "Compare diagonal and forward travel over ten seconds at 30 and 60 fps."
+  ],
+  "follow-camera": [
+    "Place a pivot near the shoulders. Sweep a sphere toward the desired camera position, excluding the player. Shorten the boom on contact and ease it back after clearance.",
+    "Back into a corner, turn 180 degrees and verify the camera stays outside the wall."
+  ],
+  "physics-step": [
+    "Accumulate elapsed seconds and advance simulation in fixed increments. Limit catch-up after a stall. Keep previous and current transforms and interpolate only the displayed pose.",
+    "Replay the same inputs at 30, 60 and 120 fps and compare positions at equal tick counts."
+  ],
+  "wrestling": [
+    "Model stance, entry, grip, defense, finish and recovery as states. Require range and facing before pairing athletes. Anchor both animations to a shared pivot and release on a defensive sprawl. Award a game point once per completed action.",
+    "Test an out-of-range entry, a defended entry and a clean finish. Only the finish changes the score."
+  ],
+  "combat-timing": [
+    "Define startup, active and recovery ticks. Enable contact only while active. Track opponents already hit by this action. Resolve blocking before damage and clear action state on restart.",
+    "Hold contact across three active ticks and verify one hit. Repeat with a block."
+  ],
+  "car-drift": [
+    "Decompose velocity into forward and lateral components. Use lower lateral damping under handbrake. Restore grip progressively and limit steering at high speed. Keep visual wheel spin separate from chassis motion.",
+    "Repeat a turn with and without handbrake. Compare lateral speed and time to regain grip."
+  ],
+  "npc-navigation": [
+    "Build a navigation mesh with agent clearance. Project destinations onto reachable ground. Follow waypoints with a stopping radius and replan only when blocked or the goal moves significantly.",
+    "Block a corridor and test an unreachable target. The agent must stop or reroute without oscillation."
+  ],
+  "character-animation": [
+    "Check skeleton compatibility and whether clips include root motion. Choose one movement authority. Blend using horizontal speed with separate enter and exit thresholds. Match footfall phases.",
+    "Film a slow acceleration and check planted feet for sliding and the torso for sudden jumps."
+  ],
+  "gltf-assets": [
+    "Preserve the original asset. Check units, origin and joint names. Track textures and animation clips before optimization. Test a reduced copy against the original under identical lighting.",
+    "Compare download size, bounding height, animation count and skin deformation at extreme poses."
+  ],
+  "touch-controls": [
+    "Track each touch by pointer ID. Capture the movement pointer, apply a radial dead zone and keep action pointers independent. Reset on cancel, focus loss and orientation change.",
+    "Move and jump simultaneously, then interrupt the gesture. Verify the player returns to idle."
+  ],
+  "mobile-performance": [
+    "Record a repeatable camera route on the target device. Measure frame times after warmup. Change one variable per run, starting with resolution, shadows and draw calls. Compare the median and 95th percentile.",
+    "Report device, viewport and timings before and after each change. Flag unmeasured targets."
+  ]
+}

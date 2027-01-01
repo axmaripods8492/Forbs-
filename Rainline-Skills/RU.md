@@ -1,12 +1,12 @@
 # Rainline Skills · Русский
 
-![Skills](https://img.shields.io/badge/Skills-68-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-272-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-80-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-320-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
 
 [English](EN.md) · [Русский](RU.md) · [Português (Brasil)](PT-BR.md) · [Español (Argentina)](ES-AR.md)
 
 Выбери задачу, приложи нужные материалы и адаптируй пример. Проверь результат перед публикацией. Для работы по этим инструкциям нужен отдельный доступ к соответствующим сервисам.
 
-[HyperFrames](#hyperframes) · [Adobe](#adobe) · [Workspace](#workspace) · [ChatGPT](#chatgpt) · [Office](#office) · [Remotion](#remotion) · [OpenAI](#openai)
+[🎮 3D Games](#3d-games) · [HyperFrames](#hyperframes) · [Adobe](#adobe) · [Workspace](#workspace) · [ChatGPT](#chatgpt) · [Office](#office) · [Remotion](#remotion) · [OpenAI](#openai)
 
 ## HyperFrames
 
@@ -586,3 +586,77 @@
 
 ✅ example link without keys
 
+
+## 3D Games
+
+### 69 · three-scene
+
+> Создай адаптивную 3D-арену на Three.js.
+
+[🎮 SKILL.md · EN](dist/rainline-three-scene/SKILL.md)
+
+### 70 · player-motion
+
+> Сделай движение героя относительно камеры.
+
+[🎮 SKILL.md · EN](dist/rainline-player-motion/SKILL.md)
+
+### 71 · follow-camera
+
+> Настрой камеру от третьего лица без прохода сквозь стены.
+
+[🎮 SKILL.md · EN](dist/rainline-follow-camera/SKILL.md)
+
+### 72 · physics-step
+
+> Отдели физику от частоты кадров.
+
+[🎮 SKILL.md · EN](dist/rainline-physics-step/SKILL.md)
+
+### 73 · wrestling
+
+> Сделай проход в ноги в вольной борьбе.
+
+[🎮 SKILL.md · EN](dist/rainline-wrestling/SKILL.md)
+
+### 74 · combat-timing
+
+> Настрой удары и блок в спортивной игре.
+
+[🎮 SKILL.md · EN](dist/rainline-combat-timing/SKILL.md)
+
+### 75 · car-drift
+
+> Настрой аркадный дрифт на закрытой трассе.
+
+[🎮 SKILL.md · EN](dist/rainline-car-drift/SKILL.md)
+
+### 76 · npc-navigation
+
+> Проложи путь NPC в обход препятствий.
+
+[🎮 SKILL.md · EN](dist/rainline-npc-navigation/SKILL.md)
+
+### 77 · character-animation
+
+> Смешай анимации покоя, шага и бега.
+
+[🎮 SKILL.md · EN](dist/rainline-character-animation/SKILL.md)
+
+### 78 · gltf-assets
+
+> Импортируй и оптимизируй героя GLB.
+
+[🎮 SKILL.md · EN](dist/rainline-gltf-assets/SKILL.md)
+
+### 79 · touch-controls
+
+> Добавь джойстик и кнопки действий на телефон.
+
+[🎮 SKILL.md · EN](dist/rainline-touch-controls/SKILL.md)
+
+### 80 · mobile-performance
+
+> Найди причины падения FPS на мобильном 3D-уровне.
+
+[🎮 SKILL.md · EN](dist/rainline-mobile-performance/SKILL.md)

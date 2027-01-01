@@ -1,5 +1,7 @@
 # Rainline Skills · Español (Argentina)
 
+![Skills](https://img.shields.io/badge/Skills-68-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-272-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
+
 [English](EN.md) · [Русский](RU.md) · [Português (Brasil)](PT-BR.md) · [Español (Argentina)](ES-AR.md)
 
 Elegí la tarea, adjuntá los materiales necesarios y adaptá el ejemplo. Revisá el resultado antes de compartirlo. Las guías requieren acceso por separado a las herramientas correspondientes.
@@ -8,293 +10,579 @@ Elegí la tarea, adjuntá los materiales necesarios y adaptá el ejemplo. Revis�
 
 ## HyperFrames
 
-### gsap
+🟪 **Material → Qué revisar**
+
+### 01 · gsap
+
+📥 **Títulos**
 
 > Animá tres títulos cada 0,2 s.
 
-### hyperframes
+✅ inicio en 0, 0,2 y 0,4 s
+
+### 02 · hyperframes
+
+📥 **Logo y tamaño**
 
 > Armá una intro HTML de 6 s con logo.
 
-### hyperframes-cli
+✅ proporciones finales
+
+### 03 · hyperframes-cli
+
+📥 **Carpeta del proyecto**
 
 > Validá la composición y generá una vista previa por CLI.
 
-### hyperframes-registry
+✅ código de salida y vista previa
+
+### 04 · hyperframes-registry
+
+📥 **Dos escenas**
 
 > Buscá una transición en el catálogo y mostrá sus ajustes.
 
-### website-to-hyperframes
+✅ duración de la superposición
+
+### 05 · website-to-hyperframes
+
+📥 **URL y guion**
 
 > Hacé una demo de 10 s de mi página.
+
+✅ botones legibles en el celular
 
 
 ## Adobe
 
-### adobe-batch-edit-photos
+🟥 **Material → Qué revisar**
+
+### 06 · adobe-batch-edit-photos
+
+📥 **Serie y referencia**
 
 > Igualá la exposición de las cinco fotos.
 
-### adobe-before-and-after-image-edit
+✅ detalle en las luces
+
+### 07 · adobe-before-and-after-image-edit
+
+📥 **Retrato**
 
 > Mostrá el retrato antes y después lado a lado.
 
-### adobe-cleanup-audio
+✅ misma escala en ambas versiones
+
+### 08 · adobe-cleanup-audio
+
+📥 **Audio con pausa**
 
 > Reducí el ruido del ventilador sin alterar la voz.
 
-### adobe-create-mockups
+✅ finales de palabras con auriculares
+
+### 09 · adobe-create-mockups
+
+📥 **PNG y foto de la taza**
 
 > Poné mi logo en una taza blanca.
 
-### adobe-create-social-variations
+✅ curvatura del diseño
+
+### 10 · adobe-create-social-variations
+
+📥 **Afiche**
 
 > Adaptá el afiche a 1:1 y 9:16 sin cortar texto.
 
-### adobe-design-from-template
+✅ márgenes de fecha y precio
+
+### 11 · adobe-design-from-template
+
+📥 **Menú y precios**
 
 > Usá una plantilla para armar un menú A4.
 
-### adobe-design-to-pdf
+✅ revisar cada fila
+
+### 12 · adobe-design-to-pdf
+
+📥 **Diseño**
 
 > Exportá las dos páginas en un PDF.
 
-### adobe-edit-quick-cut
+✅ orden de páginas y fuentes
+
+### 13 · adobe-edit-quick-cut
+
+📥 **Clips y momentos clave**
 
 > Sacá las pausas y armá un video vertical de 15 s.
 
-### adobe-expand-image
+✅ audio en los cortes
+
+### 14 · adobe-expand-image
+
+📥 **Foto original**
 
 > Ampliá el cielo a 9:16 sin estirar el auto.
 
-### adobe-firefly-boards
+✅ horizonte y forma de las ruedas
+
+### 15 · adobe-firefly-boards
+
+📥 **Referencias**
 
 > Agrupá las referencias por paleta en el tablero.
 
-### adobe-fonts
+✅ nombres de paletas y fuentes
+
+### 16 · adobe-fonts
+
+📥 **Texto con Ё, Й, Ъ**
 
 > Sugerí dos tipografías con cirílico.
 
-### adobe-match-style
+✅ pesos y glifos
+
+### 17 · adobe-match-style
+
+📥 **Modelo y destino**
 
 > Aplicá los colores de referencia a la segunda foto.
 
-### adobe-product-photo-cutout
+✅ piel y tonos blancos
+
+### 18 · adobe-product-photo-cutout
+
+📥 **Foto del producto**
 
 > Recortá la zapatilla en PNG transparente.
 
-### adobe-remove-replace-objects
+✅ bordes sobre fondo oscuro
+
+### 19 · adobe-remove-replace-objects
+
+📥 **Foto marcada**
 
 > Sacá el tacho y reconstruí la vereda.
 
-### adobe-retouch-portraits
+✅ continuidad de las baldosas
+
+### 20 · adobe-retouch-portraits
+
+📥 **Original**
 
 > Reducí el brillo conservando la textura de la piel.
 
-### adobe-standardize-headshots
+✅ textura de piel al 100%
+
+### 21 · adobe-standardize-headshots
+
+📥 **Retratos**
 
 > Unificá los retratos del equipo con fondo gris.
 
-### adobe-stock-search-and-license
+✅ altura de los ojos en la serie
+
+### 22 · adobe-stock-search-and-license
+
+📥 **Uso previsto**
 
 > Buscá tres fotos urbanas y mostrá las licencias antes de comprar.
 
-### adobe-summarize-media
+✅ restricciones por licencia
+
+### 23 · adobe-summarize-media
+
+📥 **Entrevista**
 
 > Resumí la entrevista en cinco puntos.
+
+✅ minuto de cada idea
 
 
 ## Workspace
 
-### library
+🟦 **Material → Qué revisar**
+
+### 24 · library
+
+📥 **Parte del nombre**
 
 > Buscá el último presupuesto y mostrá la ruta.
 
-### library-file-and-goal-links
+✅ carpeta y fecha de edición
+
+### 25 · library-file-and-goal-links
+
+📥 **Nombres del informe y la meta**
 
 > Pasame enlaces al informe guardado y su objetivo.
 
-### template-creator
+✅ ambos enlaces
+
+### 26 · template-creator
+
+📥 **Brief de ejemplo**
 
 > Armá una plantilla del brief con fechas en blanco.
 
-### skill-creator
+✅ sin datos del cliente anterior
+
+### 27 · skill-creator
+
+📥 **Reglas de revisión**
 
 > Creá una habilidad de corrección con dos pruebas.
 
-### generate-audio
+✅ prueba con y sin error
+
+### 28 · generate-audio
+
+📥 **Descripción de lluvia**
 
 > Generá 8 s de lluvia sin música.
 
-### static-app-previews
+✅ duración y cierre suave
+
+### 29 · static-app-previews
+
+📥 **HTML y CSS**
 
 > Mostrá la calculadora HTML en formato móvil.
 
-### maintain-space
+✅ botones a 375 px
+
+### 30 · maintain-space
+
+📥 **Carpeta y plazo**
 
 > Detectá páginas desactualizadas del espacio.
 
-### manage-schedules
+✅ fecha de última edición
+
+### 31 · manage-schedules
+
+📥 **Proyecto**
 
 > Listá las programaciones semanales con sus husos.
 
-### organize-space
+✅ huso horario y próxima ejecución
+
+### 32 · organize-space
+
+📥 **Lista de páginas**
 
 > Proponé carpetas antes de mover las páginas.
 
-### page-comments
+✅ rutas actuales y propuestas
+
+### 33 · page-comments
+
+📥 **Página**
 
 > Resumí comentarios pendientes por sección.
 
-### write-page
+✅ sin hilos resueltos
+
+### 34 · write-page
+
+📥 **Notas**
 
 > Armá una página con responsables y plazos.
+
+✅ plazos pendientes señalados
 
 
 ## ChatGPT
 
-### answers-charts
+🟩 **Material → Qué revisar**
+
+### 35 · answers-charts
+
+📥 **CSV con fechas**
 
 > Graficá los ingresos mensuales del CSV con la moneda.
 
-### visualize
+✅ total anual y moneda
+
+### 36 · visualize
+
+📥 **Ruta de 120 km**
 
 > Mostrá cómo cambia el tiempo de viaje con la velocidad.
 
-### sites
+✅ 2 h a 60 km/h
+
+### 37 · sites
+
+📥 **Tres proyectos**
 
 > Armá un portfolio sin publicarlo.
 
-### sites-remix
+✅ enlaces y vista móvil
+
+### 38 · sites-remix
+
+📥 **URL**
 
 > Creá una variante oscura en una copia.
 
-### answers-learning
+✅ original intacto y texto legible
+
+### 39 · answers-learning
+
+📥 **Curso y tema**
 
 > Haceme cinco preguntas de opción múltiple sobre fracciones.
 
-### writing-blocks
+✅ una opción correcta por pregunta
+
+### 40 · writing-blocks
+
+📥 **Motivo y nueva fecha**
 
 > Redactá un correo breve por demora en la entrega.
 
-### answers-images
+✅ sin promesas extra
+
+### 41 · answers-images
+
+📥 **Tipos de nube**
 
 > Mostrá imágenes de tres tipos de nubes con rótulos.
 
-### plugin-management
+✅ fuente y epígrafe por foto
+
+### 42 · plugin-management
+
+📥 **Calendario**
 
 > Buscá una integración de calendario y listá los permisos.
 
-### answers-image-picker
+✅ separar lectura y escritura
+
+### 43 · answers-image-picker
+
+📥 **Marca**
 
 > Mostrá tres opciones de logo antes de terminar.
 
-### create-pet
+✅ ícono legible a 32 px
+
+### 44 · create-pet
+
+📥 **Paleta y pose**
 
 > Creá un zorrito animado verde menta.
 
-### pets
+✅ ciclo fluido
+
+### 45 · pets
+
+📥 **Perfil actual**
 
 > Listá mis mascotas y marcá la activa.
 
-### update-pet
+✅ mascota activa sin cambios
+
+### 46 · update-pet
+
+📥 **Nombre de mascota**
 
 > Mostrá mi mascota con bufanda azul.
 
-### personal-context
+✅ cara visible
+
+### 47 · personal-context
+
+📥 **Proyecto**
 
 > Recordá mi formato de exportación e indicá dudas.
 
-### video-understanding
+✅ separar hechos de suposiciones
+
+### 48 · video-understanding
+
+📥 **Video**
 
 > Marcá el tiempo de cada cambio de plano.
 
-### answers-ask-user-input
+✅ revisar cortes cuadro por cuadro
+
+### 49 · answers-ask-user-input
+
+📥 **Plataforma**
 
 > Preguntame formato y duración antes de editar.
+
+✅ opciones de formato y duración
 
 
 ## Office
 
-### pdf
+🟧 **Material → Qué revisar**
+
+### 50 · pdf
+
+📥 **PDF**
 
 > Extraé la tabla de la página 3 del PDF y revisá los totales.
 
-### documents
+✅ suma de filas y total impreso
+
+### 51 · documents
+
+📥 **Notas**
 
 > Pasá mis notas a DOCX con títulos.
 
-### presentations
+✅ títulos en el panel de navegación
+
+### 52 · presentations
+
+📥 **Guion y público**
 
 > Armá seis diapositivas con notas según el esquema.
 
-### spreadsheets
+✅ notas por diapositiva
+
+### 53 · spreadsheets
+
+📥 **Gastos**
 
 > Armá un presupuesto XLSX con fórmulas de suma mensual.
+
+✅ recálculo al editar un importe
 
 
 ## Remotion
 
-### remotion-best-practices
+🟨 **Material → Qué revisar**
+
+### 54 · remotion-best-practices
+
+📥 **Código**
 
 > Revisá los tiempos al cambiar los FPS.
 
-### remotion-captions
+✅ misma duración a 30 y 60 fps
+
+### 55 · remotion-captions
+
+📥 **SRT**
 
 > Dividí el SRT en subtítulos de dos líneas.
 
-### remotion-create
+✅ sin tiempos superpuestos
+
+### 56 · remotion-create
+
+📥 **Lienzo 1080×1920**
 
 > Creá una composición vertical de 5 s a 60 fps.
 
-### remotion-docs
+✅ exactamente 300 fotogramas
+
+### 57 · remotion-docs
+
+📥 **Versión del paquete**
 
 > Buscá el ejemplo oficial de Sequence para mi versión.
 
-### remotion-elements
+✅ enlace y compatibilidad
+
+### 58 · remotion-elements
+
+📥 **Nombre y cargo**
 
 > Creá un zócalo animado reutilizable.
 
-### remotion-interactivity
+✅ probar un apellido largo
+
+### 59 · remotion-interactivity
+
+📥 **Código del reproductor**
 
 > Agregá reproducción y barra de búsqueda al reproductor.
 
-### remotion-license
+✅ avance en pausa
+
+### 60 · remotion-license
+
+📥 **Equipo y uso**
 
 > Revisá los términos de Remotion para mi equipo.
 
-### remotion-maps
+✅ fecha y fuente de condiciones
+
+### 61 · remotion-maps
+
+📥 **Dos puntos**
 
 > Animá la ruta entre las dos coordenadas.
 
-### remotion-markup
+✅ orden de latitud y longitud
+
+### 62 · remotion-markup
+
+📥 **Diseño y fuente**
 
 > Convertí la portada a marcado de Remotion.
 
-### remotion-multimedia
+✅ saltos de línea
+
+### 63 · remotion-multimedia
+
+📥 **Audio y FPS**
 
 > Sincronizá mi voz con el fotograma 30.
 
-### remotion-render
+✅ fotograma 30 a 60 fps equivale a 0,5 s
+
+### 64 · remotion-render
+
+📥 **ID de composición**
 
 > Renderizá en MP4 y verificá la duración.
 
-### remotion-saas
+✅ resolución y último fotograma
+
+### 65 · remotion-saas
+
+📥 **Volumen de tareas**
 
 > Diseñá una cola de renderizado con límite de reintentos.
 
-### remotion-studio
+✅ reintentos sin duplicados
+
+### 66 · remotion-studio
+
+📥 **Entrada**
 
 > Mostrá los primeros 90 fotogramas en Studio.
 
-### remotion-upgrade
+✅ fotogramas 0–89 sin saltos
+
+### 67 · remotion-upgrade
+
+📥 **Dependencias**
 
 > Revisá versiones y planificá una actualización reversible.
+
+✅ compilación de prueba y reversión
 
 
 ## OpenAI
 
-### openai-docs
+🟫 **Material → Qué revisar**
+
+### 68 · openai-docs
+
+📥 **Lenguaje y versión del SDK**
 
 > Buscá un ejemplo oficial de Responses API y citá la guía.
+
+✅ ejemplo sin claves y enlace
 

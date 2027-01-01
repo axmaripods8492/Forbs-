@@ -1,0 +1,68 @@
+gsap	Animate three titles 0.2 s apart	Покажи три заголовка с интервалом 0,2 с	Anime três títulos a cada 0,2 s	Animá tres títulos cada 0,2 s
+hyperframes	Build a 6 s HTML intro with a logo	Сделай HTML-заставку с логотипом на 6 с	Crie uma abertura HTML de 6 s com logo	Armá una intro HTML de 6 s con logo
+hyperframes-cli	Check this composition and render a preview via CLI	Проверь композицию и собери превью через CLI	Valide a composição e gere uma prévia via CLI	Validá la composición y generá una vista previa por CLI
+hyperframes-registry	Find a registry transition and show its settings	Найди переход в каталоге и покажи настройки	Busque uma transição no catálogo e mostre os ajustes	Buscá una transición en el catálogo y mostrá sus ajustes
+website-to-hyperframes	Turn my landing page into a 10 s demo	Собери демо на 10 с из моего лендинга	Faça uma demo de 10 s da minha página	Hacé una demo de 10 s de mi página
+adobe-batch-edit-photos	Match exposure across these five photos	Выровняй экспозицию пяти фото	Uniformize a exposição das cinco fotos	Igualá la exposición de las cinco fotos
+adobe-before-and-after-image-edit	Show the original and corrected portrait side by side	Покажи портрет до и после коррекции рядом	Mostre o retrato antes e depois lado a lado	Mostrá el retrato antes y después lado a lado
+adobe-cleanup-audio	Reduce fan noise while preserving speech	Убери шум вентилятора, сохрани голос	Reduza o ruído do ventilador sem alterar a voz	Reducí el ruido del ventilador sin alterar la voz
+adobe-create-mockups	Place my logo on a white mug	Помести мой логотип на белую кружку	Aplique meu logo em uma caneca branca	Poné mi logo en una taza blanca
+adobe-create-social-variations	Adapt this poster to 1:1 and 9:16 without cropping text	Адаптируй афишу под 1:1 и 9:16 без обрезки текста	Adapte o cartaz para 1:1 e 9:16 sem cortar texto	Adaptá el afiche a 1:1 y 9:16 sin cortar texto
+adobe-design-from-template	Use a template to make an A4 café menu	Сделай меню кафе A4 по шаблону	Use um modelo para criar um cardápio A4	Usá una plantilla para armar un menú A4
+adobe-design-to-pdf	Export this two-page design as one PDF	Сохрани две страницы макета одним PDF	Exporte as duas páginas em um PDF	Exportá las dos páginas en un PDF
+adobe-edit-quick-cut	Trim pauses and make a 15 s vertical cut	Вырежи паузы и сделай вертикальный ролик на 15 с	Corte pausas e monte um vídeo vertical de 15 s	Sacá las pausas y armá un video vertical de 15 s
+adobe-expand-image	Extend the sky to fit 9:16 without stretching the car	Продли небо до 9:16 без растяжения машины	Expanda o céu para 9:16 sem esticar o carro	Ampliá el cielo a 9:16 sin estirar el auto
+adobe-firefly-boards	Group my references by palette on a mood board	Сгруппируй референсы по палитре на доске	Agrupe referências por paleta no painel	Agrupá las referencias por paleta en el tablero
+adobe-fonts	Suggest two fonts with Cyrillic support	Подбери два шрифта с кириллицей	Sugira duas fontes com cirílico	Sugerí dos tipografías con cirílico
+adobe-match-style	Apply the reference colors to the second photo	Перенеси цвета образца на второе фото	Aplique as cores da referência à segunda foto	Aplicá los colores de referencia a la segunda foto
+adobe-product-photo-cutout	Cut out the shoe as a transparent PNG	Вырежи кроссовок в прозрачный PNG	Recorte o tênis em PNG transparente	Recortá la zapatilla en PNG transparente
+adobe-remove-replace-objects	Remove the bin and restore the pavement	Убери урну и восстанови тротуар	Remova a lixeira e reconstrua a calçada	Sacá el tacho y reconstruí la vereda
+adobe-retouch-portraits	Reduce glare while keeping skin texture	Уменьши блики, сохрани текстуру кожи	Reduza o brilho mantendo a textura da pele	Reducí el brillo conservando la textura de la piel
+adobe-standardize-headshots	Align team portraits on a gray background	Выровняй портреты команды на сером фоне	Padronize os retratos da equipe em fundo cinza	Unificá los retratos del equipo con fondo gris
+adobe-stock-search-and-license	Find three city photos and show license terms before purchase	Найди три фото города и покажи лицензии до покупки	Busque três fotos urbanas e mostre as licenças antes da compra	Buscá tres fotos urbanas y mostrá las licencias antes de comprar
+adobe-summarize-media	Summarize this interview in five points	Выдели пять главных мыслей интервью	Resuma a entrevista em cinco pontos	Resumí la entrevista en cinco puntos
+library	Find my latest budget file and show its path	Найди последний файл бюджета и покажи путь	Localize o orçamento mais recente e mostre o caminho	Buscá el último presupuesto y mostrá la ruta
+library-file-and-goal-links	Link the saved report and its goal	Дай ссылки на сохранённый отчёт и его цель	Mostre links do relatório salvo e da meta	Pasame enlaces al informe guardado y su objetivo
+template-creator	Turn this brief into a reusable template with blank dates	Сделай шаблон брифа с пустыми датами	Crie um modelo deste briefing com datas em branco	Armá una plantilla del brief con fechas en blanco
+skill-creator	Create a proofreading skill with two test cases	Создай навык вычитки текста с двумя тестами	Crie uma habilidade de revisão com dois testes	Creá una habilidad de corrección con dos pruebas
+generate-audio	Generate 8 s of rain without music	Создай 8 с шума дождя без музыки	Gere 8 s de chuva sem música	Generá 8 s de lluvia sin música
+static-app-previews	Preview this HTML calculator on a phone layout	Покажи HTML-калькулятор в мобильном виде	Mostre a calculadora HTML em tela de celular	Mostrá la calculadora HTML en formato móvil
+maintain-space	Check the project space for outdated pages	Найди устаревшие страницы проекта	Identifique páginas desatualizadas no espaço	Detectá páginas desactualizadas del espacio
+manage-schedules	List weekly schedules with time zones	Покажи еженедельные расписания с часовыми поясами	Liste as agendas semanais com fusos	Listá las programaciones semanales con sus husos
+organize-space	Propose folders for these pages before moving them	Предложи папки для страниц до переноса	Sugira pastas antes de mover as páginas	Proponé carpetas antes de mover las páginas
+page-comments	Summarize unresolved comments by section	Сгруппируй открытые замечания по разделам	Resuma comentários pendentes por seção	Resumí comentarios pendientes por sección
+write-page	Draft a project page with owners and deadlines	Составь страницу проекта со сроками и ответственными	Crie uma página com responsáveis e prazos	Armá una página con responsables y plazos
+answers-charts	Plot monthly revenue from my CSV with currency labels	Построй график выручки по месяцам из CSV с валютой	Trace a receita mensal do CSV com a moeda	Graficá los ingresos mensuales del CSV con la moneda
+visualize	Show how changing speed affects travel time	Покажи интерактивно зависимость времени пути от скорости	Mostre como a velocidade altera o tempo de viagem	Mostrá cómo cambia el tiempo de viaje con la velocidad
+sites	Build a portfolio draft without publishing	Сделай черновик сайта-портфолио без публикации	Crie um portfólio sem publicar	Armá un portfolio sin publicarlo
+sites-remix	Make a dark variant of my site in a copy	Сделай тёмную версию сайта в копии	Crie uma versão escura em uma cópia	Creá una variante oscura en una copia
+answers-learning	Quiz me on fractions with five multiple-choice questions	Дай пять вопросов по дробям с вариантами ответа	Faça cinco perguntas de múltipla escolha sobre frações	Haceme cinco preguntas de opción múltiple sobre fracciones
+writing-blocks	Draft a short delivery delay email	Напиши короткое письмо о задержке доставки	Redija um e-mail curto sobre atraso na entrega	Redactá un correo breve por demora en la entrega
+answers-images	Show labeled images of three cloud types	Покажи изображения трёх видов облаков с подписями	Mostre imagens de três tipos de nuvem com legendas	Mostrá imágenes de tres tipos de nubes con rótulos
+plugin-management	Find a calendar integration and list permissions	Найди интеграцию календаря и перечисли разрешения	Busque uma integração de agenda e liste permissões	Buscá una integración de calendario y listá los permisos
+answers-image-picker	Show three logo directions before finalizing	Покажи три варианта логотипа до финализации	Mostre três opções de logo antes de finalizar	Mostrá tres opciones de logo antes de terminar
+create-pet	Create a mint green animated fox pet	Создай анимированного лисёнка мятного цвета	Crie uma raposinha animada verde-menta	Creá un zorrito animado verde menta
+pets	List my pets and identify the active one	Покажи питомцев и отметь активного	Liste meus mascotes e indique o ativo	Listá mis mascotas y marcá la activa
+update-pet	Preview a blue scarf on my existing pet	Покажи моего питомца с синим шарфом	Mostre meu mascote com cachecol azul	Mostrá mi mascota con bufanda azul
+personal-context	Recall my preferred export format and flag uncertainty	Вспомни мой формат экспорта и отметь сомнения	Recupere meu formato de exportação e indique dúvidas	Recordá mi formato de exportación e indicá dudas
+video-understanding	Timestamp each camera change in this clip	Отметь время смены планов в ролике	Marque o tempo de cada troca de plano	Marcá el tiempo de cada cambio de plano
+answers-ask-user-input	Ask me to choose a format and duration before editing	Перед монтажом уточни формат и длительность	Pergunte formato e duração antes da edição	Preguntame formato y duración antes de editar
+pdf	Extract the table on PDF page 3 and check totals	Извлеки таблицу со страницы 3 PDF и проверь итоги	Extraia a tabela da página 3 do PDF e confira os totais	Extraé la tabla de la página 3 del PDF y revisá los totales
+documents	Format my notes as a DOCX with headings	Оформи заметки в DOCX с заголовками	Formate as notas em DOCX com títulos	Pasá mis notas a DOCX con títulos
+presentations	Turn my outline into six slides with notes	Сделай по плану шесть слайдов с заметками	Crie seis slides com notas a partir do roteiro	Armá seis diapositivas con notas según el esquema
+spreadsheets	Build an XLSX budget with monthly sum formulas	Создай бюджет XLSX с формулами сумм по месяцам	Crie um orçamento XLSX com somas mensais por fórmula	Armá un presupuesto XLSX con fórmulas de suma mensual
+remotion-best-practices	Check my composition for frame-dependent timing issues	Проверь тайминг композиции при смене FPS	Revise o tempo da composição ao mudar o FPS	Revisá los tiempos al cambiar los FPS
+remotion-captions	Split this SRT into two-line captions	Разбей SRT на субтитры по две строки	Divida o SRT em legendas de duas linhas	Dividí el SRT en subtítulos de dos líneas
+remotion-create	Create a 5 s vertical Remotion composition at 60 fps	Создай вертикальную композицию Remotion на 5 с при 60 fps	Crie uma composição vertical de 5 s a 60 fps	Creá una composición vertical de 5 s a 60 fps
+remotion-docs	Find the official Sequence example for my version	Найди официальный пример Sequence для моей версии	Encontre o exemplo oficial de Sequence para minha versão	Buscá el ejemplo oficial de Sequence para mi versión
+remotion-elements	Build a reusable animated lower third	Собери многоразовую анимированную плашку с именем	Crie uma legenda de identificação animada reutilizável	Creá un zócalo animado reutilizable
+remotion-interactivity	Add a play button and seek bar to my player	Добавь плееру кнопку запуска и перемотку	Adicione reprodução e barra de progresso interativa	Agregá reproducción y barra de búsqueda al reproductor
+remotion-license	Check current Remotion license terms for my team size	Проверь условия Remotion для размера моей команды	Confira os termos atuais do Remotion para minha equipe	Revisá los términos de Remotion para mi equipo
+remotion-maps	Animate a route between the two supplied coordinates	Анимируй маршрут между двумя заданными точками	Anime a rota entre as duas coordenadas	Animá la ruta entre las dos coordenadas
+remotion-markup	Convert my title card into Remotion markup	Перенеси титульный кадр в разметку Remotion	Converta a abertura em marcação Remotion	Convertí la portada a marcado de Remotion
+remotion-multimedia	Sync my voice track to frame 30	Запусти мою озвучку с кадра 30	Sincronize minha voz com o quadro 30	Sincronizá mi voz con el fotograma 30
+remotion-render	Render my composition to MP4 and check duration	Выведи композицию в MP4 и проверь длительность	Renderize em MP4 e confira a duração	Renderizá en MP4 y verificá la duración
+remotion-saas	Design a render queue with retry limits	Спроектируй очередь рендера с лимитом повторов	Projete uma fila de renderização com limite de tentativas	Diseñá una cola de renderizado con límite de reintentos
+remotion-studio	Open Studio and preview the first 90 frames	Покажи первые 90 кадров в Studio	Mostre os primeiros 90 quadros no Studio	Mostrá los primeros 90 fotogramas en Studio
+remotion-upgrade	Check package versions and plan a reversible upgrade	Сверь версии пакетов и составь план обновления с откатом	Confira versões e planeje atualização com reversão	Revisá versiones y planificá una actualización reversible
+openai-docs	Find an official Responses API example and cite the guide	Найди официальный пример Responses API и дай ссылку	Busque um exemplo oficial da Responses API e cite o guia	Buscá un ejemplo oficial de Responses API y citá la guía

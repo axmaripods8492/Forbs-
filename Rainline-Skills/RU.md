@@ -1,5 +1,7 @@
 # Rainline Skills · Русский
 
+![Skills](https://img.shields.io/badge/Skills-68-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-272-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
+
 [English](EN.md) · [Русский](RU.md) · [Português (Brasil)](PT-BR.md) · [Español (Argentina)](ES-AR.md)
 
 Выбери задачу, приложи нужные материалы и адаптируй пример. Проверь результат перед публикацией. Для работы по этим инструкциям нужен отдельный доступ к соответствующим сервисам.
@@ -8,293 +10,579 @@
 
 ## HyperFrames
 
-### gsap
+🟪 **Что подготовить → Что проверить**
+
+### 01 · gsap
+
+📥 **Titles**
 
 > Покажи три заголовка с интервалом 0,2 с.
 
-### hyperframes
+✅ starts at 0, 0.2 and 0.4 s
+
+### 02 · hyperframes
+
+📥 **Logo and size**
 
 > Сделай HTML-заставку с логотипом на 6 с.
 
-### hyperframes-cli
+✅ final proportions
+
+### 03 · hyperframes-cli
+
+📥 **Project folder**
 
 > Проверь композицию и собери превью через CLI.
 
-### hyperframes-registry
+✅ exit code and preview file
+
+### 04 · hyperframes-registry
+
+📥 **Two scenes**
 
 > Найди переход в каталоге и покажи настройки.
 
-### website-to-hyperframes
+✅ overlap duration
+
+### 05 · website-to-hyperframes
+
+📥 **URL and script**
 
 > Собери демо на 10 с из моего лендинга.
+
+✅ button readability on mobile
 
 
 ## Adobe
 
-### adobe-batch-edit-photos
+🟥 **Что подготовить → Что проверить**
+
+### 06 · adobe-batch-edit-photos
+
+📥 **Batch and reference**
 
 > Выровняй экспозицию пяти фото.
 
-### adobe-before-and-after-image-edit
+✅ highlight detail
+
+### 07 · adobe-before-and-after-image-edit
+
+📥 **Portrait**
 
 > Покажи портрет до и после коррекции рядом.
 
-### adobe-cleanup-audio
+✅ identical zoom on both sides
+
+### 08 · adobe-cleanup-audio
+
+📥 **Recording with silence**
 
 > Убери шум вентилятора, сохрани голос.
 
-### adobe-create-mockups
+✅ word endings on headphones
+
+### 09 · adobe-create-mockups
+
+📥 **PNG and mug photo**
 
 > Помести мой логотип на белую кружку.
 
-### adobe-create-social-variations
+✅ curvature on the surface
+
+### 10 · adobe-create-social-variations
+
+📥 **Poster**
 
 > Адаптируй афишу под 1:1 и 9:16 без обрезки текста.
 
-### adobe-design-from-template
+✅ margins around date and price
+
+### 11 · adobe-design-from-template
+
+📥 **Menu and prices**
 
 > Сделай меню кафе A4 по шаблону.
 
-### adobe-design-to-pdf
+✅ row-by-row accuracy
+
+### 12 · adobe-design-to-pdf
+
+📥 **Design**
 
 > Сохрани две страницы макета одним PDF.
 
-### adobe-edit-quick-cut
+✅ page order and fonts
+
+### 13 · adobe-edit-quick-cut
+
+📥 **Clips and highlights**
 
 > Вырежи паузы и сделай вертикальный ролик на 15 с.
 
-### adobe-expand-image
+✅ audio at cuts
+
+### 14 · adobe-expand-image
+
+📥 **Source image**
 
 > Продли небо до 9:16 без растяжения машины.
 
-### adobe-firefly-boards
+✅ horizon and wheel shape
+
+### 15 · adobe-firefly-boards
+
+📥 **References**
 
 > Сгруппируй референсы по палитре на доске.
 
-### adobe-fonts
+✅ palette labels and sources
+
+### 16 · adobe-fonts
+
+📥 **Sample with Ё, Й, Ъ**
 
 > Подбери два шрифта с кириллицей.
 
-### adobe-match-style
+✅ weights and glyphs
+
+### 17 · adobe-match-style
+
+📥 **Reference and target**
 
 > Перенеси цвета образца на второе фото.
 
-### adobe-product-photo-cutout
+✅ skin tones and whites
+
+### 18 · adobe-product-photo-cutout
+
+📥 **Product photo**
 
 > Вырежи кроссовок в прозрачный PNG.
 
-### adobe-remove-replace-objects
+✅ edges on a dark background
+
+### 19 · adobe-remove-replace-objects
+
+📥 **Marked photo**
 
 > Убери урну и восстанови тротуар.
 
-### adobe-retouch-portraits
+✅ alignment of pavement seams
+
+### 20 · adobe-retouch-portraits
+
+📥 **Original**
 
 > Уменьши блики, сохрани текстуру кожи.
 
-### adobe-standardize-headshots
+✅ skin texture at 100% zoom
+
+### 21 · adobe-standardize-headshots
+
+📥 **Headshots**
 
 > Выровняй портреты команды на сером фоне.
 
-### adobe-stock-search-and-license
+✅ consistent eye level
+
+### 22 · adobe-stock-search-and-license
+
+📥 **Intended use**
 
 > Найди три фото города и покажи лицензии до покупки.
 
-### adobe-summarize-media
+✅ restrictions per license
+
+### 23 · adobe-summarize-media
+
+📥 **Interview**
 
 > Выдели пять главных мыслей интервью.
+
+✅ timestamp for each claim
 
 
 ## Workspace
 
-### library
+🟦 **Что подготовить → Что проверить**
+
+### 24 · library
+
+📥 **Partial name**
 
 > Найди последний файл бюджета и покажи путь.
 
-### library-file-and-goal-links
+✅ folder and modification date
+
+### 25 · library-file-and-goal-links
+
+📥 **Report and goal names**
 
 > Дай ссылки на сохранённый отчёт и его цель.
 
-### template-creator
+✅ both links
+
+### 26 · template-creator
+
+📥 **Sample brief**
 
 > Сделай шаблон брифа с пустыми датами.
 
-### skill-creator
+✅ no former client details
+
+### 27 · skill-creator
+
+📥 **Editing rules**
 
 > Создай навык вычитки текста с двумя тестами.
 
-### generate-audio
+✅ one flawed and one clean test
+
+### 28 · generate-audio
+
+📥 **Rain description**
 
 > Создай 8 с шума дождя без музыки.
 
-### static-app-previews
+✅ duration and smooth ending
+
+### 29 · static-app-previews
+
+📥 **HTML and CSS**
 
 > Покажи HTML-калькулятор в мобильном виде.
 
-### maintain-space
+✅ buttons at 375 px width
+
+### 30 · maintain-space
+
+📥 **Folder and cutoff**
 
 > Найди устаревшие страницы проекта.
 
-### manage-schedules
+✅ last edit date
+
+### 31 · manage-schedules
+
+📥 **Project name**
 
 > Покажи еженедельные расписания с часовыми поясами.
 
-### organize-space
+✅ time zone and next run
+
+### 32 · organize-space
+
+📥 **Page list**
 
 > Предложи папки для страниц до переноса.
 
-### page-comments
+✅ old and proposed paths
+
+### 33 · page-comments
+
+📥 **Page**
 
 > Сгруппируй открытые замечания по разделам.
 
-### write-page
+✅ resolved threads excluded
+
+### 34 · write-page
+
+📥 **Notes**
 
 > Составь страницу проекта со сроками и ответственными.
+
+✅ unknown deadlines flagged
 
 
 ## ChatGPT
 
-### answers-charts
+🟩 **Что подготовить → Что проверить**
+
+### 35 · answers-charts
+
+📥 **Dated CSV**
 
 > Построй график выручки по месяцам из CSV с валютой.
 
-### visualize
+✅ annual total and currency
+
+### 36 · visualize
+
+📥 **120 km route**
 
 > Покажи интерактивно зависимость времени пути от скорости.
 
-### sites
+✅ 2 h at 60 km/h
+
+### 37 · sites
+
+📥 **Three projects**
 
 > Сделай черновик сайта-портфолио без публикации.
 
-### sites-remix
+✅ links and mobile layout
+
+### 38 · sites-remix
+
+📥 **Site URL**
 
 > Сделай тёмную версию сайта в копии.
 
-### answers-learning
+✅ original intact and text readable
+
+### 39 · answers-learning
+
+📥 **Grade and topic**
 
 > Дай пять вопросов по дробям с вариантами ответа.
 
-### writing-blocks
+✅ one correct choice per question
+
+### 40 · writing-blocks
+
+📥 **Reason and new date**
 
 > Напиши короткое письмо о задержке доставки.
 
-### answers-images
+✅ no extra promises
+
+### 41 · answers-images
+
+📥 **Cloud names**
 
 > Покажи изображения трёх видов облаков с подписями.
 
-### plugin-management
+✅ source and caption per image
+
+### 42 · plugin-management
+
+📥 **Calendar name**
 
 > Найди интеграцию календаря и перечисли разрешения.
 
-### answers-image-picker
+✅ separate read and write permissions
+
+### 43 · answers-image-picker
+
+📥 **Brand name**
 
 > Покажи три варианта логотипа до финализации.
 
-### create-pet
+✅ icon clarity at 32 px
+
+### 44 · create-pet
+
+📥 **Palette and pose**
 
 > Создай анимированного лисёнка мятного цвета.
 
-### pets
+✅ seamless loop
+
+### 45 · pets
+
+📥 **Current profile**
 
 > Покажи питомцев и отметь активного.
 
-### update-pet
+✅ active pet unchanged
+
+### 46 · update-pet
+
+📥 **Pet name**
 
 > Покажи моего питомца с синим шарфом.
 
-### personal-context
+✅ scarf leaves face visible
+
+### 47 · personal-context
+
+📥 **Project name**
 
 > Вспомни мой формат экспорта и отметь сомнения.
 
-### video-understanding
+✅ distinguish facts from guesses
+
+### 48 · video-understanding
+
+📥 **Video**
 
 > Отметь время смены планов в ролике.
 
-### answers-ask-user-input
+✅ frame-by-frame cut check
+
+### 49 · answers-ask-user-input
+
+📥 **Platform**
 
 > Перед монтажом уточни формат и длительность.
+
+✅ aspect ratio and duration options
 
 
 ## Office
 
-### pdf
+🟧 **Что подготовить → Что проверить**
+
+### 50 · pdf
+
+📥 **PDF**
 
 > Извлеки таблицу со страницы 3 PDF и проверь итоги.
 
-### documents
+✅ row sum versus printed total
+
+### 51 · documents
+
+📥 **Notes**
 
 > Оформи заметки в DOCX с заголовками.
 
-### presentations
+✅ headings in navigation pane
+
+### 52 · presentations
+
+📥 **Outline and audience**
 
 > Сделай по плану шесть слайдов с заметками.
 
-### spreadsheets
+✅ speaker notes per slide
+
+### 53 · spreadsheets
+
+📥 **Expense list**
 
 > Создай бюджет XLSX с формулами сумм по месяцам.
+
+✅ recalculation after changing a value
 
 
 ## Remotion
 
-### remotion-best-practices
+🟨 **Что подготовить → Что проверить**
+
+### 54 · remotion-best-practices
+
+📥 **Code**
 
 > Проверь тайминг композиции при смене FPS.
 
-### remotion-captions
+✅ same duration at 30 and 60 fps
+
+### 55 · remotion-captions
+
+📥 **SRT**
 
 > Разбей SRT на субтитры по две строки.
 
-### remotion-create
+✅ no overlapping cues
+
+### 56 · remotion-create
+
+📥 **1080×1920 canvas**
 
 > Создай вертикальную композицию Remotion на 5 с при 60 fps.
 
-### remotion-docs
+✅ exactly 300 frames
+
+### 57 · remotion-docs
+
+📥 **Package version**
 
 > Найди официальный пример Sequence для моей версии.
 
-### remotion-elements
+✅ source link and compatibility
+
+### 58 · remotion-elements
+
+📥 **Name and role**
 
 > Собери многоразовую анимированную плашку с именем.
 
-### remotion-interactivity
+✅ test a long surname
+
+### 59 · remotion-interactivity
+
+📥 **Player code**
 
 > Добавь плееру кнопку запуска и перемотку.
 
-### remotion-license
+✅ seeking while paused
+
+### 60 · remotion-license
+
+📥 **Team size and use**
 
 > Проверь условия Remotion для размера моей команды.
 
-### remotion-maps
+✅ date and source of terms
+
+### 61 · remotion-maps
+
+📥 **Two points**
 
 > Анимируй маршрут между двумя заданными точками.
 
-### remotion-markup
+✅ latitude and longitude order
+
+### 62 · remotion-markup
+
+📥 **Layout and font**
 
 > Перенеси титульный кадр в разметку Remotion.
 
-### remotion-multimedia
+✅ line breaks
+
+### 63 · remotion-multimedia
+
+📥 **Audio and FPS**
 
 > Запусти мою озвучку с кадра 30.
 
-### remotion-render
+✅ frame 30 at 60 fps is 0.5 s
+
+### 64 · remotion-render
+
+📥 **Composition ID**
 
 > Выведи композицию в MP4 и проверь длительность.
 
-### remotion-saas
+✅ resolution and last frame
+
+### 65 · remotion-saas
+
+📥 **Job volume**
 
 > Спроектируй очередь рендера с лимитом повторов.
 
-### remotion-studio
+✅ retries without duplicates
+
+### 66 · remotion-studio
+
+📥 **Entry point**
 
 > Покажи первые 90 кадров в Studio.
 
-### remotion-upgrade
+✅ frames 0–89 without gaps
+
+### 67 · remotion-upgrade
+
+📥 **Dependency file**
 
 > Сверь версии пакетов и составь план обновления с откатом.
+
+✅ test build and rollback
 
 
 ## OpenAI
 
-### openai-docs
+🟫 **Что подготовить → Что проверить**
+
+### 68 · openai-docs
+
+📥 **Language and SDK version**
 
 > Найди официальный пример Responses API и дай ссылку.
+
+✅ example link without keys
 

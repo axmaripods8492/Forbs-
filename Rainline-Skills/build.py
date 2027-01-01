@@ -1,24 +1,44 @@
-"""Build independent skill guides. Requires Python 3.9+."""
+"""Rainline Skills: build, search, verify and package local guides."""
+import argparse
 import csv
 import json
 import re
 from pathlib import Path
+from zipfile import ZipFile, ZipInfo
 
-root = Path(__file__).resolve().parent
-rows = list(csv.reader((root / "catalog.tsv").open(encoding="utf8"), delimiter="\t"))
-assert len(rows) == len({row[0] for row in rows}) == 80
-for row in rows:
-    assert len(row) == 5 and all(x.strip() for x in row)
-    assert re.fullmatch("[a-z0-9-]+", row[0])
+ROOT = Path(__file__).resolve().parent
+LANGS = ("EN", "RU", "PT-BR", "ES-AR")
 
-steps = json.loads((root / "games/steps.json").read_text(encoding="utf8"))
-assert len(steps) == 12 and set(steps) <= {row[0] for row in rows}
-for name, *examples in rows:
-    folder = root / "dist" / ("rainline-" + name)
-    folder.mkdir(parents=True, exist_ok=True)
+
+def load(root):
+    catalog = {}
+    with (root / "catalog.tsv").open(encoding="utf8", newline="") as stream:
+        for i, row in enumerate(csv.reader(stream, delimiter="\t"), 1):
+            if len(row) != 5 or any(not x.strip() or "\n" in x or "\r" in x for x in row):
+                raise ValueError(f"catalog.tsv line {i}: expected ID and four single-line prompts")
+            name, *examples = row
+            if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name) or len(name) > 55:
+                raise ValueError(f"line {i}: invalid ID {name!r}")
+            if name in catalog:
+                raise ValueError(f"line {i}: duplicate ID {name}")
+            catalog[name] = examples
+    if not catalog:
+        raise ValueError("empty catalog")
+    steps = json.loads((root / "games/steps.json").read_text(encoding="utf8"))
+    if not isinstance(steps, dict):
+        raise ValueError("expected game instructions keyed by ID")
+    for name, pair in steps.items():
+        if name not in catalog or not isinstance(pair, list) or len(pair) != 2 or not all(
+                isinstance(x, str) and x.strip() for x in pair):
+            raise ValueError(f"invalid game instructions for {name}")
+    return catalog, steps
+
+
+def render(name, examples, steps):
+    description = json.dumps("Use for requests like this one — " + examples[0] + ".", ensure_ascii=False)
     guide = f"""---
 name: rainline-{name}
-description: "Use for requests like this one — {examples[0]}."
+description: {description}
 ---
 
 # {name}
@@ -35,5 +55,65 @@ Check the result against the request and report any untested parts.
         guide += f"## Implementation\n\n{plan}\n\n## Playtest\n\n{test}\n\n"
     for lang, prompt in zip(("EN","RU","PT-BR","ES-AR"), examples):
         guide += f"## {lang}\n\n{prompt}.\n\n"
-    (folder / "SKILL.md").write_text(guide, encoding="utf8")
-print(f"Built {len(rows)} guides")
+    return guide.encode("utf8")
+
+
+def run(argv=None, root=ROOT):
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="action")
+    commands.add_parser("build")
+    commands.add_parser("check")
+    search = commands.add_parser("search")
+    search.add_argument("query")
+    search.add_argument("--lang", type=str.upper, choices=LANGS, default="EN")
+    pack = commands.add_parser("pack")
+    pack.add_argument("output", type=Path)
+    pack.add_argument("ids", nargs="+")
+    args = parser.parse_args(argv)
+    catalog, steps = load(root)
+    if args.action == "search":
+        hits = 0
+        for name, prompts in catalog.items():
+            if args.query.casefold() in " ".join([name, *prompts]).casefold():
+                print(name, prompts[LANGS.index(args.lang)], sep="\t")
+                hits += 1
+        return 0 if hits else 1
+
+    guides = {f"rainline-{key}/SKILL.md": render(key, values, steps)
+              for key, values in catalog.items()}
+    if args.action == "pack":
+        unknown = set(args.ids) - catalog.keys()
+        if unknown:
+            raise ValueError("unknown IDs: " + ", ".join(sorted(unknown)))
+        license_bytes = (root / "LICENSE").read_bytes()
+        with ZipFile(args.output, "x") as archive:
+            archive.writestr(ZipInfo("LICENSE"), license_bytes)
+            for name in sorted(set(args.ids)):
+                path = f"rainline-{name}/SKILL.md"
+                archive.writestr(ZipInfo(path), guides[path])
+        print(args.output)
+        return 0
+
+    directory = root / "dist"
+    if args.action == "check":
+        actual = {p.relative_to(directory).as_posix() for p in directory.rglob("SKILL.md")}
+        errors = sorted(actual ^ guides.keys())
+        errors += [p for p in sorted(actual & guides.keys())
+                   if (directory / p).read_bytes() != guides[p]]
+        if errors:
+            raise ValueError("missing, extra or changed files: " + ", ".join(errors))
+        print(f"Verified {len(guides)} guides, {len(steps)} game workflows")
+        return 0
+    for name, data in guides.items():
+        target = directory / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    print(f"Built {len(guides)} guides")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(run())
+    except (ValueError, OSError, csv.Error) as error:
+        raise SystemExit(f"Rainline: {error}") from None

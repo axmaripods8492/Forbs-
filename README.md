@@ -14,6 +14,25 @@ Independent, multilingual task guides for AI assistants. Pick a workflow, supply
 
 **Rainline Skills** — каталог задач для ИИ-ассистентов. В каждой карточке есть три части. 📥 показывает, что подготовить, цитата даёт готовый запрос, а ✅ подсказывает, как проверить результат.
 
+## 🔎 Rainline CLI · Offline search and ZIP export
+
+Search across four languages, display results in your preferred language and export only the guides you need. Python 3.9+ with the standard library is enough. No API key or network connection is needed after download.
+
+```sh
+git clone https://github.com/axmaripods8492/Forbs-.git
+cd Forbs-/Rainline-Skills
+python3 build.py search дрифт --lang ru
+python3 build.py search wrestling --lang es-ar
+python3 build.py pack sports.zip wrestling car-drift
+python3 build.py check
+```
+
+Поиск работает по ID и тексту всех четырёх языков. Параметр `--lang` выбирает язык ответа. Первый запрос покажет `car-drift`. В архив попадут два каталога с инструкциями и лицензия MIT. Если файл уже существует, выбери другое имя. Команда `check` сверяет сгенерированные файлы с исходниками без перезаписи.
+
+**Exit codes** · 0 success · 1 no matches or validation error (see stderr) · 2 invalid command syntax.
+
+[Contributing](CONTRIBUTING.md) · [License](LICENSE) · [Python tests](Rainline-Skills/test_build.py)
+
 ## 🎮 3D Game Development
 
 [12 игровых навыков](Rainline-Skills/games/README.md) · [Все 80 файлов SKILL.md](Rainline-Skills/dist/) · [Примеры JavaScript](Rainline-Skills/games/motion.mjs)

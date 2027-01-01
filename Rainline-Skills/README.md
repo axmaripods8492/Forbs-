@@ -56,6 +56,21 @@ Independent, multilingual task guides for AI assistants. Pick a workflow, supply
 > [!NOTE]
 > Примеры можно использовать прямо из браузера. Python нужен только для создания отдельных файлов `SKILL.md`. Код сторонних сервисов, аккаунты и подписки в проект не входят.
 
+## 🔎 Rainline CLI · Offline search and ZIP export
+
+Search across four languages, display results in your preferred language and export only the guides you need. Python 3.9+ with the standard library is enough. No API key or network connection is needed after download.
+
+```sh
+python3 build.py search дрифт --lang ru
+python3 build.py search wrestling --lang es-ar
+python3 build.py pack sports.zip wrestling car-drift
+python3 build.py check
+```
+
+Поиск работает по ID и тексту всех четырёх языков. Параметр `--lang` выбирает язык ответа. Первый запрос покажет `car-drift`. В архив попадут два каталога с инструкциями и лицензия MIT. Если файл уже существует, выбери другое имя. Команда `check` сверяет сгенерированные файлы с исходниками без перезаписи.
+
+**Exit codes** · 0 success · 1 no matches or validation error (see stderr) · 2 invalid command syntax.
+
 ## 🛠️ Генератор · Python 3.9+
 
 ```bash
@@ -63,7 +78,7 @@ cd Rainline-Skills
 python3 build.py
 ```
 
-[build.py](build.py) читает [catalog.tsv](catalog.tsv). В каждой строке пять полей, разделённых табуляцией. Первое поле задаёт идентификатор, следующие четыре содержат примеры EN, RU, PT-BR и ES-AR. Для текущей версии требуется ровно 80 уникальных идентификаторов.
+[build.py](build.py) читает [catalog.tsv](catalog.tsv). В каждой строке пять полей, разделённых табуляцией. Первое поле задаёт идентификатор, следующие четыре содержат примеры EN, RU, PT-BR и ES-AR. Число навыков определяется по каталогу. Каждый идентификатор должен быть уникальным.
 
 После запуска открой, например, `dist/rainline-remotion-render/SKILL.md`. Генератор включает общий порядок работы и примеры из TSV. Дополнительные подсказки для проверки хранятся в языковых руководствах. При повторном запуске файлы в папках навыков перезаписываются.
 

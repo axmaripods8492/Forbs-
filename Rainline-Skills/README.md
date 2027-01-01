@@ -1,16 +1,68 @@
-# Rainline Skills
+<div align="center">
 
-**68 workflows · 272 examples · Python 3.9+ · MIT**
+# 🌧️ Rainline Skills
 
-[English](EN.md) · [Русский](RU.md) · [Português (Brasil)](PT-BR.md) · [Español (Argentina)](ES-AR.md)
+**Video · Design · Automation · Documents**
 
-Choose a task, attach your own inputs when needed and adapt the example. Check the result before sharing. These independent guides require separate access to the relevant tools.
+![Skills](https://img.shields.io/badge/Skills-68-635BFF?style=for-the-badge) ![Examples](https://img.shields.io/badge/Examples-272-007E87?style=for-the-badge) ![Languages](https://img.shields.io/badge/Languages-4-D14975?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3.9%2B-2563EB?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-15803D?style=for-the-badge)
 
-Выбери задачу, приложи нужные материалы и адаптируй пример. Проверь результат перед публикацией. Для работы по этим инструкциям нужен отдельный доступ к соответствующим сервисам.
+[English](EN.md) · [Русский](RU.md) · [Português do Brasil](PT-BR.md) · [Español de Argentina](ES-AR.md)
 
-Escolha a tarefa, anexe os materiais necessários e adapte o exemplo. Confira o resultado antes de compartilhar. Os guias exigem acesso separado às ferramentas correspondentes.
+</div>
 
-Elegí la tarea, adjuntá los materiales necesarios y adaptá el ejemplo. Revisá el resultado antes de compartirlo. Las guías requieren acceso por separado a las herramientas correspondientes.
+Independent, multilingual task guides for AI assistants. Pick a workflow, supply your own materials and check the result against a concrete target. Each language edition covers all 68 tasks.
+
+**Rainline Skills** — каталог задач для ИИ-ассистентов. В каждой карточке есть три части. 📥 показывает, что подготовить, цитата даёт готовый запрос, а ✅ подсказывает, как проверить результат.
+
+## 🧭 Каталог · Explore
+
+| Раздел | Карточки | Что можно сделать |
+| --- | ---: | --- |
+| 🟪 [HyperFrames](RU.md#hyperframes) | 5 | Анимировать заголовки, собрать HTML-заставку или превратить лендинг в видеодемо |
+| 🟥 [Adobe](RU.md#adobe) | 18 | Обработать серию фотографий, очистить речь от шума, подготовить макеты для соцсетей |
+| 🟦 [Workspace](RU.md#workspace) | 11 | Найти файлы, собрать шаблон брифа, разобрать комментарии команды |
+| 🟩 [ChatGPT](RU.md#chatgpt) | 15 | Построить график, разобрать видео по таймкодам, подготовить тест по теме |
+| 🟧 [Office](RU.md#office) | 4 | Проверить таблицу из PDF, оформить DOCX, подготовить слайды и бюджет XLSX |
+| 🟨 [Remotion](RU.md#remotion) | 14 | Синхронизировать звук, добавить субтитры, проверить кадры и экспортировать MP4 |
+| 🟫 [OpenAI](RU.md#openai) | 1 | Найти пример Responses API для своей версии SDK |
+
+## 🎬 Пример проекта · Vertical video
+
+Собери вертикальный ролик из своих клипов. Начни с [разбора видео](RU.md#48--video-understanding), затем выбери [композицию](RU.md#56--remotion-create) и [экспорт](RU.md#64--remotion-render). Для первого запроса достаточно приложить исходники и указать, какие моменты сохранить.
+
+> Найди три самых чётких плана машины и укажи их таймкоды. Предложи монтаж на 15 секунд в формате 1080×1920, 60 fps. Начни с общего плана, затем покажи детали и закончи проездом. Сохрани звук двигателя. Перед экспортом покажи план склеек.
+
+| Время | Кадры при 60 fps | Проверка |
+| --- | --- | --- |
+| 0–3 с | 0–179 | Машина целиком помещается в кадр |
+| 3–9 с | 180–539 | Детали в фокусе, звук на склейках ровный |
+| 9–15 с | 540–899 | Проезд завершается без чёрного кадра |
+
+**Контроль экспорта** · 15 секунд × 60 кадров/с = 900 кадров. Если исходник снят при 30 fps, проверь движение покадрово. При экспорте в 60 fps кадры могут повторяться.
+
+## ⚡ Быстрый старт · Quick start
+
+1. Открой инструкцию на своём языке. Поиск по странице работает по названию навыка и тексту запроса.
+2. Скопируй цитату, замени параметры на свои и приложи материалы в чате с доступом к нужному инструменту.
+3. Проверь результат по строке ✅. Если нужна правка, укажи конкретную страницу, кадр или участок изображения.
+
+> [!NOTE]
+> Примеры можно использовать прямо из браузера. Python нужен только для создания отдельных файлов `SKILL.md`. Код сторонних сервисов, аккаунты и подписки в проект не входят.
+
+## 🛠️ Генератор · Python 3.9+
+
+```bash
+cd Rainline-Skills
+python3 build.py
+```
+
+[build.py](build.py) читает [catalog.tsv](catalog.tsv). В каждой строке пять полей, разделённых табуляцией. Первое поле задаёт идентификатор, следующие четыре содержат примеры EN, RU, PT-BR и ES-AR. Для текущей версии требуется ровно 68 уникальных идентификаторов.
+
+После запуска открой, например, `dist/rainline-remotion-render/SKILL.md`. Генератор включает общий порядок работы и примеры из TSV. Дополнительные подсказки для проверки хранятся в языковых руководствах. При повторном запуске файлы в папках навыков перезаписываются.
+
+## 🌍 Contributing · Как помочь
+
+Чтобы предложить исправление, укажи язык, номер карточки, текущую фразу и свой вариант. Если меняешь пример запроса, обнови его в соответствующем руководстве и TSV. Проверь сборку перед отправкой. Используй вымышленные данные вместо личных файлов и ключей доступа.
 
 ## Build / Сборка / Gerar / Generar
 
@@ -25,3 +77,6 @@ Desde la carpeta del proyecto, ejecutá `python3 build.py`. Revisá las carpetas
 ## Scope
 
 Independent prompt templates. No vendor implementation, credentials, plug-in installation or account permissions are included. MIT applies to the original material here only. Service names identify the intended tools. No endorsement is implied.
+
+
+[MIT License](LICENSE)
